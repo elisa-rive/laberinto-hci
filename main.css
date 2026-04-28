@@ -1,0 +1,28 @@
+body{
+  text-align:center;
+  font-family:Arial;
+  background:black;
+  color:white;
+}
+
+td{
+  width:30px;
+  height:30px;
+  border:1px solid #333;
+}
+
+.pared{ background:gray; }
+.jugador{ background:lime; }
+.final{ background:gold; }
+
+#info{
+  font-size:20px;
+  margin:10px;
+}
+
+#instrucciones{
+  background:white;
+  color:black;
+  padding:10px;
+  margin:10px;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Laberinto HCI</title>
+<link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+<h1>🎮 Laberinto HCI</h1>
+
+<div id="info">
+❤️ Vidas: <span id="vidas">3</span> |
+🔢 Intentos: <span id="intentos">0</span>
+</div>
+
+<button id="btnInicio">▶️ Iniciar Juego</button>
+<button id="btnInstr">📖 Instrucciones</button>
+
+<div id="instrucciones" style="display:none;">
+<p>Presiona INICIAR</p>
+<p>Usa W A D X o flechas</p>
+<p>Responde preguntas para avanzar</p>
+</div>
+
+<div id="laberinto"></div>
+
+<div id="preguntaBox" style="display:none;">
+<h3 id="pregunta"></h3>
+<div id="opciones"></div>
+</div>
+
+<div>
+<button id="arriba">↑</button><br><br>
+<button id="izquierda">←</button>
+<button id="derecha">→</button><br><br>
+<button id="abajo">↓</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
